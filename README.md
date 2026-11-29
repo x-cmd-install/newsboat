@@ -14,11 +14,11 @@ x install newsboat
 
 ## Code insight
 
-Total: **111,409** lines of code across **428** files in the top 5 languages.
+Total: **111,404** lines of code across **428** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 56,779 | 1,872 | 9,586 | 178 |
+| Cpp | 56,774 | 1,872 | 9,582 | 178 |
 | CppHeader | 31,068 | 5,868 | 6,290 | 3 |
 | Rust | 12,443 | 538 | 2,225 | 94 |
 | CHeader | 5,816 | 518 | 1,728 | 135 |
@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1907 · **Open PRs**: 22 · **Closed issues**: 925 · **Open issues**: 393 · **Commits**: 9061
+- **Releases**: 0 · **Merged PRs**: 1910 · **Open PRs**: 22 · **Closed issues**: 925 · **Open issues**: 393 · **Commits**: 9067
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 13 | 3 | 1 | 3 | 16 |
-| last60d | 2026-09-29 | 0 | 23 | 3 | 4 | 3 | 31 |
-| 90d | 2026-08-30 | 0 | 36 | 8 | 4 | 7 | 57 |
-| last180d | 2026-06-01 | 0 | 77 | 11 | 9 | 14 | 116 |
-| 360d | 2025-12-03 | 0 | 158 | 12 | 37 | 27 | 255 |
-| last720d | 2024-12-08 | 0 | 350 | 18 | 66 | 61 | 975 |
+| 30d | 2026-10-30 | 0 | 16 | 3 | 1 | 3 | 0 |
+| last60d | 2026-09-30 | 0 | 26 | 3 | 4 | 3 | 0 |
+| 90d | 2026-08-31 | 0 | 39 | 8 | 4 | 7 | 0 |
+| last180d | 2026-06-02 | 0 | 80 | 11 | 9 | 14 | 0 |
+| 360d | 2025-12-04 | 0 | 161 | 12 | 37 | 27 | 0 |
+| last720d | 2024-12-09 | 0 | 351 | 18 | 66 | 60 | 974 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for newsboat lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:44:10Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:24:58Z._
