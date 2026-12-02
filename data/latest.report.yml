@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-01T19:01:09Z
+  collectedAt: 2026-12-02T22:47:24Z
 timeline:
   created: 2017-09-17
   lastCommit: 2026-11-28
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 3957
+  star: 3956
   watcher: 39
   fork: 255
   release: 0
   contributor: 207
-  pullRequest: 2169
+  pullRequest: 2167
   issue: 1318
 language:
   C++: 1760214
@@ -39,15 +39,15 @@ language:
 totalBytes: 2378037
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
-    mergedPR: 14
-    openPR: 4
+    mergedPR: 12
+    openPR: 3
     closedIssue: 1
     openIssue: 3
     commit: 12
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
     mergedPR: 26
     openPR: 4
@@ -55,23 +55,23 @@ recent:
     openIssue: 3
     commit: 29
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 0
-    mergedPR: 38
+    mergedPR: 37
     openPR: 9
     closedIssue: 4
     openIssue: 7
     commit: 51
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 0
-    mergedPR: 80
+    mergedPR: 77
     openPR: 12
     closedIssue: 8
     openIssue: 14
     commit: 110
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 0
     mergedPR: 161
     openPR: 13
@@ -79,9 +79,9 @@ recent:
     openIssue: 27
     commit: 255
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 0
-    mergedPR: 349
+    mergedPR: 348
     openPR: 19
     closedIssue: 66
     openIssue: 60
@@ -95,7 +95,7 @@ total:
   commit: 9067
 ---
 path: /home/runner/.x-repo/github.com/newsboat/newsboat
-collectedAt: 2026-12-01T19:01:12Z
+collectedAt: 2026-12-02T22:47:28Z
 loc:
   Cpp:
     code: 56774
