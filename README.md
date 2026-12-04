@@ -14,14 +14,14 @@ x install newsboat
 
 ## Code insight
 
-Total: **111,404** lines of code across **428** files in the top 5 languages.
+Total: **111,400** lines of code across **428** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 56,774 | 1,872 | 9,582 | 178 |
+| Cpp | 56,771 | 1,873 | 9,584 | 178 |
 | CppHeader | 31,068 | 5,868 | 6,290 | 3 |
 | Rust | 12,443 | 538 | 2,225 | 94 |
-| CHeader | 5,816 | 518 | 1,728 | 135 |
+| CHeader | 5,815 | 518 | 1,728 | 135 |
 | AsciiDoc | 2,390 | 6 | 862 | 18 |
 
 ## OpenSSF Scorecard
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,956 · **Forks**: 255 · **Open issues**: 1,318 · **Contributors**: 207
+- **Stars**: 3,957 · **Forks**: 255 · **Open issues**: 1,319 · **Contributors**: 207
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1910 · **Open PRs**: 23 · **Closed issues**: 925 · **Open issues**: 393 · **Commits**: 9067
+- **Releases**: 0 · **Merged PRs**: 1911 · **Open PRs**: 22 · **Closed issues**: 926 · **Open issues**: 393 · **Commits**: 9069
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 12 | 3 | 1 | 3 | 12 |
-| last60d | 2026-10-03 | 0 | 26 | 4 | 4 | 3 | 29 |
-| 90d | 2026-09-03 | 0 | 37 | 9 | 4 | 7 | 51 |
-| last180d | 2026-06-05 | 0 | 77 | 12 | 8 | 14 | 110 |
-| 360d | 2025-12-07 | 0 | 161 | 13 | 37 | 27 | 255 |
-| last720d | 2024-12-12 | 0 | 348 | 19 | 66 | 60 | 960 |
+| 30d | 2026-11-04 | 0 | 13 | 2 | 2 | 3 | 13 |
+| last60d | 2026-10-05 | 0 | 24 | 3 | 4 | 3 | 30 |
+| 90d | 2026-09-05 | 0 | 37 | 7 | 5 | 7 | 52 |
+| last180d | 2026-06-07 | 0 | 74 | 11 | 9 | 13 | 111 |
+| 360d | 2025-12-09 | 0 | 160 | 12 | 38 | 27 | 256 |
+| last720d | 2024-12-14 | 0 | 349 | 18 | 67 | 59 | 958 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for newsboat lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:47:48Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:07:10Z._
