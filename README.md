@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,960 · **Forks**: 257 · **Open issues**: 1,322 · **Contributors**: 207
+- **Stars**: 3,959 · **Forks**: 257 · **Open issues**: 1,322 · **Contributors**: 207
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1920 · **Open PRs**: 27 · **Closed issues**: 927 · **Open issues**: 395 · **Commits**: 9089
+- **Releases**: 0 · **Merged PRs**: 1922 · **Open PRs**: 26 · **Closed issues**: 927 · **Open issues**: 395 · **Commits**: 9093
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 15 | 8 | 1 | 4 | 14 |
-| last60d | 2026-10-15 | 0 | 31 | 9 | 4 | 6 | 32 |
-| 90d | 2026-09-15 | 0 | 42 | 9 | 5 | 9 | 50 |
-| last180d | 2026-06-17 | 0 | 78 | 15 | 9 | 16 | 103 |
-| 360d | 2025-12-19 | 0 | 164 | 17 | 37 | 29 | 255 |
-| last720d | 2024-12-24 | 0 | 351 | 21 | 68 | 59 | 961 |
+| 30d | 2026-11-15 | 0 | 16 | 7 | 1 | 4 | 16 |
+| last60d | 2026-10-16 | 0 | 32 | 8 | 4 | 6 | 34 |
+| 90d | 2026-09-16 | 0 | 44 | 8 | 5 | 9 | 52 |
+| last180d | 2026-06-18 | 0 | 80 | 14 | 9 | 16 | 105 |
+| 360d | 2025-12-20 | 0 | 165 | 16 | 37 | 29 | 257 |
+| last720d | 2024-12-25 | 0 | 352 | 20 | 68 | 59 | 965 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for newsboat lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:59:24Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:49:58Z._
