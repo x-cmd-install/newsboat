@@ -14,11 +14,11 @@ x install newsboat
 
 ## Code insight
 
-Total: **111,238** lines of code across **428** files in the top 5 languages.
+Total: **111,279** lines of code across **429** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 56,604 | 1,871 | 9,546 | 178 |
+| Cpp | 56,645 | 1,871 | 9,553 | 179 |
 | CppHeader | 31,068 | 5,868 | 6,290 | 3 |
 | Rust | 12,443 | 538 | 2,225 | 94 |
 | CHeader | 5,790 | 515 | 1,728 | 135 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,957 · **Forks**: 258 · **Open issues**: 1,322 · **Contributors**: 207
+- **Stars**: 3,959 · **Forks**: 259 · **Open issues**: 1,322 · **Contributors**: 208
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1924 · **Open PRs**: 28 · **Closed issues**: 927 · **Open issues**: 395 · **Commits**: 9097
+- **Releases**: 0 · **Merged PRs**: 1925 · **Open PRs**: 29 · **Closed issues**: 928 · **Open issues**: 394 · **Commits**: 9100
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 18 | 9 | 1 | 4 | 18 |
-| last60d | 2026-10-18 | 0 | 32 | 10 | 3 | 6 | 36 |
-| 90d | 2026-09-18 | 0 | 46 | 10 | 5 | 9 | 54 |
-| last180d | 2026-06-20 | 0 | 80 | 16 | 9 | 16 | 107 |
-| 360d | 2025-12-22 | 0 | 166 | 18 | 37 | 29 | 259 |
-| last720d | 2024-12-27 | 0 | 353 | 22 | 68 | 59 | 968 |
+| 30d | 2026-11-18 | 0 | 18 | 10 | 2 | 3 | 20 |
+| last60d | 2026-10-19 | 0 | 33 | 11 | 4 | 5 | 38 |
+| 90d | 2026-09-19 | 0 | 46 | 11 | 6 | 7 | 56 |
+| last180d | 2026-06-21 | 0 | 77 | 17 | 9 | 15 | 109 |
+| 360d | 2025-12-23 | 0 | 167 | 19 | 38 | 28 | 261 |
+| last720d | 2024-12-28 | 0 | 354 | 23 | 68 | 58 | 968 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for newsboat lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T10:18:07Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:02:45Z._
